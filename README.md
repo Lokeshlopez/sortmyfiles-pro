@@ -62,3 +62,4 @@ Build one reusable rule preset before the first big sort, and keep the dry run p
 Sortmyfiles Pro is a product of the makers of Sortmyfiles. Windows is a trademark of Microsoft Corporation. File handling behavior and available options may differ between releases, so check the in-app help for your version.
 
 <!-- m:a0fa24bf33 -->
+
